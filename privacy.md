@@ -8,4 +8,4 @@ The app does not send user data to the developer or third-party services.
 
 If you contact support, your email address and message are sent to the support address. For privacy questions, email nkaiser@outlook.com.
 
-Retention and deletion: to be confirmed.
+Support emails are deleted when no longer needed and on request.
