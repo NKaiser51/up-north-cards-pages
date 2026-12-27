@@ -1,6 +1,6 @@
 ---
 ---
-# Up North Cards Privacy Policy (Draft)
+# Up North Cards Privacy Policy
 
 Up North Cards saves the status of the game on your device. When you host or join a table, the app uses your local network to communicate with other devices at that table.
 
